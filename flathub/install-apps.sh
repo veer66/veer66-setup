@@ -10,4 +10,5 @@ flatpak install \
 	org.kde.krita \
 	org.libreoffice.LibreOffice \
 	org.telegram.desktop \
-	org.tenacityaudio.Tenacity
+	org.tenacityaudio.Tenacity \
+	io.missioncenter.MissionCenter
