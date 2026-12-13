@@ -11,4 +11,7 @@ flatpak install \
 	org.libreoffice.LibreOffice \
 	org.telegram.desktop \
 	org.tenacityaudio.Tenacity \
-	io.missioncenter.MissionCenter
+	io.missioncenter.MissionCenter \
+	com.vivaldi.Vivaldi \
+	org.mozilla.thunderbird \
+	org.videolan.VLC
