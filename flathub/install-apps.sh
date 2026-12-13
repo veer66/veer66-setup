@@ -14,4 +14,5 @@ flatpak install \
 	io.missioncenter.MissionCenter \
 	com.vivaldi.Vivaldi \
 	org.mozilla.thunderbird \
-	org.videolan.VLC
+	org.videolan.VLC \
+	com.obsproject.Studio
